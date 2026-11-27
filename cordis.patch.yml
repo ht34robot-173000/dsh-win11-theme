@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-win11-theme
+      name: dsh-win11-theme
+      config:
+        enabled: true
